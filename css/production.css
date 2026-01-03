@@ -1,0 +1,289 @@
+/* 
+ * PRODUCTION TAB STYLES (New Production Tab)
+ * Dark cards, bigger text, no +1 button.
+ */
+
+.production-new .machine-card {
+  /* Legacy styles for fallback or other parts of .production-new if any */
+  background: #0f172a;
+  color: #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+  border: 1px solid #1f2937;
+  transition: all 0.25s ease;
+}
+
+/* ========================================= */
+/*  REDESIGNED CARD (Specific to New Request) */
+/* ========================================= */
+
+.machine-card.redesigned-card {
+  background: #ffffff !important;
+  /* Force white card */
+  color: #1e293b !important;
+  padding: 0 !important;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.machine-card.redesigned-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Header */
+.card-header-redesign {
+  padding: 24px 24px 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.machine-name-redesign {
+  font-size: 2.2rem;
+  /* Larger font as requested */
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Body */
+.card-body-redesign {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.current-size-display {
+  font-size: 1.3rem;
+  color: #475569;
+}
+
+.current-size-display strong {
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.bag-count-display {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bag-count-display .sub-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.bag-count-display strong {
+  font-size: 1.8rem;
+  color: #0f172a;
+}
+
+/* Inputs */
+.input-row-redesign {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  /* Ensure vertical alignment */
+}
+
+.bag-input-redesign {
+  flex: 1;
+  /* Allow input to grow */
+  min-width: 0;
+  /* Prevent it from overflowing container */
+  padding: 18px 22px;
+  /* Increased padding */
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 1.6rem;
+  /* Larger font */
+  background: #f8fafc;
+  color: #334155;
+  height: auto;
+  /* Ensure height adjusts */
+}
+
+.bag-input-redesign:focus {
+  background: white;
+  border-color: #ef4444;
+  /* Red focus */
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+/* Buttons - RED THEME */
+/* High Specificity Overrides + !important to GUARANTEE Red Color */
+
+/* Specificity: 0-3-0 (Class + Class + Class) */
+.production-new .machine-card .btn-plus-one-red {
+  flex: 1;
+  /* Share space in action row */
+  flex-shrink: 0;
+  background: #ef4444 !important;
+  /* Red-500 FORCE */
+  color: white !important;
+  border: none;
+  border-radius: 10px;
+  font-weight: 800;
+  padding: 16px 12px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  white-space: nowrap;
+  box-shadow: 0 4px 6px rgba(239, 68, 68, 0.3);
+}
+
+.production-new .machine-card .btn-plus-one-red:hover {
+  background: #dc2626 !important;
+  transform: translateY(-1px);
+}
+
+.production-new .machine-card .btn-plus-one-red:active {
+  transform: scale(0.97);
+}
+
+.action-row-redesign {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  /* Add spacing above action row since +1 moved here */
+}
+
+/* Specificity: 0-3-0 */
+.production-new .machine-card .btn-enter-red {
+  flex: 2;
+  /* Bigger than +1 and Reset */
+  background: #dc2626 !important;
+  /* Darker Red FORCE */
+  color: white !important;
+  border: none;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 1.8rem;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(220, 38, 38, 0.2);
+  text-transform: uppercase;
+}
+
+.production-new .machine-card .btn-enter-red:hover {
+  background: #b91c1c !important;
+  box-shadow: 0 6px 12px rgba(220, 38, 38, 0.3);
+}
+
+/* Specificity: 0-3-0 */
+.production-new .machine-card .btn-reset-red {
+  flex: 1;
+  background: #7f1d1d !important;
+  /* Very Dark Red / Brownish for reset FORCE */
+  color: #fecaca !important;
+  border: none;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.production-new .machine-card .btn-reset-red:hover {
+  background: #991b1b !important;
+}
+
+
+.production-new .machine-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.production-new .machine-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.production-new .machine-name {
+  font-size: 28px;
+  font-weight: 800;
+  color: #e2e8f0;
+}
+
+.production-new .machine-header .status {
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.production-new .machine-header .status.idle {
+  background: rgba(148, 163, 184, 0.15);
+  color: #cbd5e1;
+}
+
+.production-new .machine-header .status.running {
+  background: rgba(59, 130, 246, 0.15);
+  color: #bfdbfe;
+}
+
+.production-new .machine-header .status.maintenance {
+  background: rgba(251, 191, 36, 0.15);
+  color: #fbbf24;
+}
+
+.production-new .production-input label {
+  font-weight: 700;
+  color: #e2e8f0;
+  font-size: 1.69em;
+}
+
+.production-new .production-input input {
+  background: #0b1224;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 23px;
+  width: 100%;
+  color: #e5e7eb;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.production-new .production-input input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.production-new .prod-action-btn {
+  padding: 16px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #dc2626 !important;
+  color: #fff;
+  font-weight: 800;
+  font-size: 23px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.production-new .prod-action-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.25);
+}
+
+.production-new .prod-action-btn.secondary {
+  background: #991b1b !important;
+  color: #fee2e2;
+}
+
+.production-new .prod-action-btn.ghost {
+  background: transparent;
+  color: #fecdd3;
+  border: 1px solid #7f1d1d;
+}
